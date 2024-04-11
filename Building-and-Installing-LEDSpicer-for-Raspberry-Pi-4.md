@@ -27,7 +27,7 @@ _Note: Distros may or may not install these programs by default. If not, refer t
 * `libusb-1.0`
 * `tinyxml2 6.0`
 * `libpthread-stubs0-dev`
-* ``libpulse-dev` (for PulseAudio plugin)`
+* `libpulse-dev` (for PulseAudio plugin)
 * `libasound2-dev `(for AlsaAudio plugin)
 * `libpigpio-dev` (for RaspberryPi plugin)
 
